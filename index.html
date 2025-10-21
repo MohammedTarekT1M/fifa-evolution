@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FIFA Evolution</title>
+    <link rel="shortcut icon" href="https://images.seeklogo.com/logo-png/4/2/ea-sports-2008-logo-png_seeklogo-44968.png" type="image/x-icon">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="splash">
+    <span>
+      <img src="https://images.seeklogo.com/logo-png/4/2/ea-sports-2008-logo-png_seeklogo-44968.png" width="250px">
+    </span>
+  </div>
+    <header>
+    <div class="wrap" style="display:flex; align-items:center; gap:14px; justify-content:space-between">
+      <div style="display:flex; align-items:center; gap:12px">
+        <img src="https://www.vodafone.co.uk/newscentre/wp-content/uploads/2023/02/Fifa.png" width="150px" alt="FIFA Logo">
+      </div>
+      <div style="display:flex; gap:8px; align-items:center; color:var(--muted); font-size:12px">
+        <img src="img/ps.png" width="120px" alt="Playstation Logo">
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="title">FIFA Evolution (1993 - 2025)</div>
+    <div class="subtitle">Search, filter by era, and click into cards to explore signature features, engines, and platform highlights over three decades of virtual football.</div>
+  </section>
+
+  <section class="controls">
+    <input id="q" type="search" placeholder="Search by title, year, platform, or feature… (try: women, VOLTA, Frostbite, Hypermotion)" autocomplete="off" />
+    <select id="era">
+      <option value="">All eras</option>
+      <option>16‑bit (1993–1997)</option>
+      <option>Golden 32/64‑bit (1998–2002)</option>
+      <option>PS2/Xbox Era (2003–2010)</option>
+      <option>Impact Engine (2011–2016)</option>
+      <option>Frostbite & Journey (2016–2020)</option>
+      <option>Hypermotion & Cross‑play (2021–2023)</option>
+      <option>EA Sports FC Rebrand (2023–present)</option>
+    </select>
+    <select id="sort">
+      <option value="year-asc">Sort: Old → New</option>
+      <option value="year-desc">Sort: New → Old</option>
+      <option value="name-asc">Sort: A → Z</option>
+      <option value="name-desc">Sort: Z → A</option>
+    </select>
+    <button class="primary" id="reset">Reset filters</button>
+  </section>
+
+  <section class="grid" id="grid" aria-live="polite"></section>
+
+  <div class="footer">
+    <div class="floating">Tip: Press <span class="kbd">/</span> to focus search. Use <span class="kbd">↑</span>/<span class="kbd">↓</span> in the sort menu for quick ordering.</div>
+  </div>
+
+  <dialog id="modal" style="max-width:1100px; width:clamp(320px,92vw,1100px); border:none; border-radius:16px; background:#0e1420; color:var(--text); box-shadow:0 30px 100px rgba(0,0,0,.45);">
+    <div style="padding:18px 18px 6px; border-bottom:1px solid #1b2333; display:flex; align-items:center; justify-content:space-between; gap:12px">
+      <div style="font-weight:800"></div>
+      <button id="closeModal" style="background:#003791; color:var(--text); border:1px solid #263049; border-radius:10px; padding:8px 10px; cursor:pointer;">Close</button>
+    </div>
+    <div id="modalBody"></div>
+  </dialog>
+
+  <script src="js/main.js"></script>
+    
+</body>
+</html>
